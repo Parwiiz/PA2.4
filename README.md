@@ -14,7 +14,7 @@ Before you can start this assignment, read the theory pages in the [book](https:
 In this assignment you’ll make exercises on the following topics:
 
 - Testing in python
-    - [Assert statements](./3._asserts.ipynb)
+    - [Assert statements](./3_asserts.ipynb)
     - [Tests](./4_tests.md)
 - Programming preparations for workshop and group assignments
     - [Numpy `axis`](./1_axis.ipynb)
