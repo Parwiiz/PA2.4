@@ -14,8 +14,9 @@ def test_no_even_numbers():
 def test_not_a_list():
     try:
         max_even_squared("apple")
+        assert False, "Expected an exception but none was raised"
     except TypeError as e:
-        assert "Not a list" in str(e)
+        assert "not a list" in str(e)
 
 def test_non_integer_in_list():
     try:
